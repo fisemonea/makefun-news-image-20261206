@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+output/
+assets/entry-v1-newsprint.png
